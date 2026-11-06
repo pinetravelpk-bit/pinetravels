@@ -42,7 +42,7 @@ export const heroImage = {
     "Happy family at home with trusted domestic staff support",
 };
 
-const pexels = serviceSources as Record<string, { pexelsId: number; alt: string }>;
+const pexels = serviceSources as Record<string, { pexelsId: number; alt: string; ext?: string }>;
 
 // A service's photo: the downloaded copy in public/images/services/photos
 // when the build fetched it (scripts/fetch-service-images.mjs), otherwise the
@@ -53,7 +53,7 @@ export function getServiceImageOverride(slug: string): ImageOverride | undefined
   const src = pexels[slug];
   if (!src) return local;
   return {
-    image: `https://images.pexels.com/photos/${src.pexelsId}/pexels-photo-${src.pexelsId}.jpeg?auto=compress&cs=tinysrgb&w=800&h=600&fit=crop`,
+    image: `https://images.pexels.com/photos/${src.pexelsId}/pexels-photo-${src.pexelsId}.${src.ext || "jpeg"}?auto=compress&cs=tinysrgb&fm=jpg&w=800&h=600&fit=crop`,
     alt: src.alt,
   };
 }

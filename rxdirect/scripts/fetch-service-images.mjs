@@ -1,6 +1,7 @@
 // Downloads the service photos listed in data/serviceImageSources.json (free
 // Pexels photos, no attribution required) into public/images/services/photos.
-// Runs before every build. Photos already on disk are kept, and a failed
+// Some Pexels photos are stored as .png ("ext" in the JSON); fm=jpg still
+// returns a JPEG for those. Runs before every build. Photos already on disk are kept, and a failed
 // download is only logged: content/settings/images.json points at these files,
 // and data/siteImages.ts falls back to the default photo for any that are missing.
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
@@ -13,10 +14,10 @@ mkdirSync(dir, { recursive: true });
 
 let fetched = 0;
 let missing = 0;
-for (const [slug, { pexelsId }] of Object.entries(sources)) {
+for (const [slug, { pexelsId, ext = "jpeg" }] of Object.entries(sources)) {
   const file = join(dir, `${slug}.jpg`);
   if (existsSync(file)) continue;
-  const url = `https://images.pexels.com/photos/${pexelsId}/pexels-photo-${pexelsId}.jpeg?auto=compress&cs=tinysrgb&w=1200&h=900&fit=crop`;
+  const url = `https://images.pexels.com/photos/${pexelsId}/pexels-photo-${pexelsId}.${ext}?auto=compress&cs=tinysrgb&fm=jpg&w=1200&h=900&fit=crop`;
   try {
     const res = await fetch(url, { signal: AbortSignal.timeout(20000), headers: { "User-Agent": "rxdirect-build" } });
     const type = res.headers.get("content-type") || "";
