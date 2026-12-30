@@ -1,1 +1,226 @@
-{}
+{
+  "page-home": {
+    "name": "Verified domestic staff in Pakistan | RX Direct",
+    "description": "Cooks, drivers, maids, nannies, nurses, guards and more. 18 types of home and office staff. 8 cities across Pakistan. Shortlist in 24 to 48 hours."
+  },
+  "page-hire-staff": {
+    "name": "Hire verified staff in a few easy steps | RX Direct",
+    "description": "Tell us who you need. We do the checking for you. Send the role you need and your city. We call to understand your home and hours. Get a checked shortlist in 24 to 48 hours."
+  },
+  "page-services": {
+    "name": "18 staff services, one trusted agency | RX Direct",
+    "description": "From your kitchen to your office, verified people for every job. Cooks, chefs, maids and helpers. Nannies, nurses and elderly caretakers. Drivers, guards, gardeners and couples."
+  },
+  "page-cities": {
+    "name": "Verified staff in 8 cities | RX Direct",
+    "description": "The same careful checks, wherever you live. Islamabad and Rawalpindi. Lahore, Karachi and Faisalabad. Multan, Peshawar and Gujranwala."
+  },
+  "page-jobs": {
+    "name": "Jobs for cooks, drivers, maids and more | RX Direct",
+    "description": "Good families and offices are hiring through RX Direct. Cooks, maids, nannies and helpers. Drivers, guards and office boys. Nurses, electricians and plumbers."
+  },
+  "page-staff-register": {
+    "name": "Register as verified staff | RX Direct",
+    "description": "Get verified once and get better jobs. Valid CNIC and proof of address. Contacts of previous employers. Details of your skills and experience."
+  },
+  "page-how-it-works": {
+    "name": "Simple, clear and checked at every step | RX Direct",
+    "description": "From your first message to your new staff member's first day. Tell us the role and your city. Get a shortlist in 24 to 48 hours. Interview, trial, then confirm."
+  },
+  "page-pricing": {
+    "name": "How staff pay and fees work | RX Direct",
+    "description": "No fixed list. A clear quote for your exact needs. Live-in, live-out or part-time. Hours, duties and household size. Experience and special skills."
+  },
+  "page-about": {
+    "name": "About RX Direct | RX Direct",
+    "description": "Helping Pakistani families hire staff they can trust since 2018. SECP-registered company. Office in Chandni Chowk, Rawalpindi. Staff in 8 cities."
+  },
+  "page-contact": {
+    "name": "Talk to our team | RX Direct",
+    "description": "Questions or ready to hire? We reply quickly. WhatsApp or call +92 322 1223666. Al-Bilal Plaza, Chandni Chowk, Rawalpindi. Monday to Saturday, 9 AM to 8 PM."
+  },
+  "page-faqs": {
+    "name": "Your questions, answered | RX Direct",
+    "description": "The things families ask us most. How fast? Shortlist in 24 to 48 hours. Checked? CNIC, address and references. Not right? Free replacement in 6 months."
+  },
+  "page-registration": {
+    "name": "A registered company you can check | RX Direct",
+    "description": "Not an informal middleman. A real, accountable business. SECP, CUIN 0347436. Punjab Labour Department. FBR tax and PESSI."
+  },
+  "service-cooks": {
+    "name": "Verified Cooks | RX Direct",
+    "description": "Home cooks for daily Pakistani, continental and family meals, live-in or live-out. Live-in or live-out arrangements. Daily Pakistani, continental and family-style cooking. Trial period before permanent hiring."
+  },
+  "service-chefs": {
+    "name": "Verified Chefs | RX Direct",
+    "description": "Professional chefs for entertaining, events and elevated household dining. Experience with multi-course, event-scale and fusion menus. Practical cooking skills test before shortlisting. Suitable for households that entertain or host frequently."
+  },
+  "service-drivers": {
+    "name": "Verified Drivers | RX Direct",
+    "description": "Licensed, experienced family and corporate drivers who know the city routes. Valid driving license verified. Defensive driving experience. Familiar with Islamabad & Rawalpindi routes."
+  },
+  "service-maids": {
+    "name": "Verified Maids | RX Direct",
+    "description": "Full household maids for cleaning, laundry and daily upkeep. Full household cleaning, laundry & upkeep. Live-in or live-out options. Matched to your household routine & language."
+  },
+  "service-helpers": {
+    "name": "Verified Helpers | RX Direct",
+    "description": "General & kitchen helpers for daily chores and support to your cook or maid. Kitchen prep, cleanup and general chore support. Ideal alongside a cook, maid or larger household staff. Live-in or live-out options."
+  },
+  "service-cleaners": {
+    "name": "Verified Cleaners | RX Direct",
+    "description": "Daily, weekly or deep-cleaning staff for homes, offices and short-term rentals. Daily, weekly or one-time deep clean options. Trained in modern cleaning equipment & products. Available for homes, offices & short-lets."
+  },
+  "service-security-guards": {
+    "name": "Verified Security Guards | RX Direct",
+    "description": "Trained, uniformed guards for homes, offices and gated communities. Day, night & 24-hour shift options. Uniformed and trained in basic security protocol. Suitable for homes, offices & gated communities."
+  },
+  "service-office-boys": {
+    "name": "Verified Office Boys | RX Direct",
+    "description": "Reliable office support staff for pantry, errands and general office assistance. Punctual and presentable for corporate settings. Trained in basic office etiquette. Available full-time or part-time."
+  },
+  "service-babysitters-nannies": {
+    "name": "Verified Babysitters & Nannies | RX Direct",
+    "description": "Caring, experienced nannies and babysitters for infants, toddlers and school-age kids. Experience with infants, toddlers & school-age kids. First-aid awareness preferred. Full-time, part-time or occasional booking."
+  },
+  "service-gardeners": {
+    "name": "Verified Gardeners | RX Direct",
+    "description": "Skilled gardeners (mali) for lawn care, plant maintenance and seasonal upkeep. Daily, weekly or visit-based scheduling. Experience with lawns, seasonal plants & landscaping. Own basic gardening tools."
+  },
+  "service-nurses": {
+    "name": "Verified Nurses | RX Direct",
+    "description": "Qualified home nurses for post-surgery recovery, elderly care and ongoing medical support. Day, night or 24-hour shift coverage. Experience with post-surgery and elderly care. Comfortable with medication schedules and vitals monitoring."
+  },
+  "service-caretakers": {
+    "name": "Verified Caretakers | RX Direct",
+    "description": "Companion caretakers for elderly or unwell family members, daily support, mobility help and company. Daily companionship and routine support. Mobility and daily-living assistance. Live-in or day-shift arrangements."
+  },
+  "service-couples": {
+    "name": "Verified Domestic Couples | RX Direct",
+    "description": "Husband-and-wife staff pairs, typically cook plus helper or driver plus helper, placed together. Shared live-in accommodation, simpler for households to manage. Common pairings: cook + helper, or driver + helper. Both individuals verified and interviewed."
+  },
+  "service-batman": {
+    "name": "Verified Batman (Personal Attendant) | RX Direct",
+    "description": "A dedicated personal attendant (batman/NCB) for daily errands, packing, scheduling and personal support. Dedicated one-on-one personal support, not shared household duties. Experience with travel packing, errands and schedule management. Disciplined, presentable and reliable candidates."
+  },
+  "service-electricians": {
+    "name": "Verified Electricians | RX Direct",
+    "description": "Licensed household and office electricians for wiring, repairs, installations and urgent fault fixes. One-time repair or ongoing maintenance arrangements. Experience with household and office wiring systems. Own tools and safety equipment."
+  },
+  "service-plumbers": {
+    "name": "Verified Plumbers | RX Direct",
+    "description": "Experienced plumbers for leak repairs, fixture installation, drainage issues and bathroom or kitchen plumbing work. One-time repair or ongoing maintenance arrangements. Experience with bathroom, kitchen and water-tank plumbing. Own tools and standard fittings on hand."
+  },
+  "service-carpenters": {
+    "name": "Verified Carpenters | RX Direct",
+    "description": "Skilled carpenters for furniture repair, custom woodwork, door and window fittings, and cabinetry. One-time project or ongoing maintenance arrangements. Experience with furniture, cabinetry and door/window fittings. Custom woodwork on request."
+  },
+  "service-painters": {
+    "name": "Verified Painters | RX Direct",
+    "description": "Experienced painters for interior and exterior painting, touch-ups, and full house or office repainting. Single-room touch-ups or full house/office repaints. Experience with interior and exterior finishes. Wall preparation and surface repair included."
+  },
+  "city-islamabad": {
+    "name": "Domestic staff in Islamabad | RX Direct",
+    "description": "Verified domestic staff across Islamabad's sectors, from F-6 to Bahria Town. DHA Islamabad. Bahria Town Islamabad. Askari 10, 11 & 14."
+  },
+  "city-rawalpindi": {
+    "name": "Domestic staff in Rawalpindi | RX Direct",
+    "description": "Trusted staffing for Rawalpindi's homes and businesses, from Saddar to Bahria Town. DHA Rawalpindi. Bahria Town Rawalpindi. Askari Housing Schemes."
+  },
+  "city-lahore": {
+    "name": "Domestic staff in Lahore | RX Direct",
+    "description": "Verified domestic staff for Lahore's homes and offices, from DHA to Gulberg. DHA Lahore. Bahria Town Lahore. Askari 10 & 11."
+  },
+  "city-karachi": {
+    "name": "Domestic staff in Karachi | RX Direct",
+    "description": "Reliable domestic staffing across Karachi, from Clifton to DHA and beyond. Clifton & Defence (DHA). Bahria Town Karachi. Askari 5 & Malir Cantt."
+  },
+  "city-faisalabad": {
+    "name": "Domestic staff in Faisalabad | RX Direct",
+    "description": "Verified domestic staff for Pakistan's textile capital, from Wapda City to Madina Town. Wapda City. Madina Town. Jinnah Colony."
+  },
+  "city-multan": {
+    "name": "Domestic staff in Multan | RX Direct",
+    "description": "Verified domestic staff across Multan, from DHA Multan to Cantt and Gulgasht Colony. DHA Multan. Wapda Town. Gulgasht Colony."
+  },
+  "city-peshawar": {
+    "name": "Domestic staff in Peshawar | RX Direct",
+    "description": "Verified domestic staff across Peshawar, from Hayatabad to DHA Peshawar and Cantt. Hayatabad. University Town. DHA Peshawar."
+  },
+  "city-gujranwala": {
+    "name": "Domestic staff in Gujranwala | RX Direct",
+    "description": "Verified domestic staff across Gujranwala, from DHA Gujranwala to Model Town and Satellite Town. DHA Gujranwala. Model Town. Satellite Town."
+  },
+  "job-cooks": {
+    "name": "Job: Home Cook at RX Direct",
+    "description": "Good families and businesses are hiring through RX Direct. 2+ years cooking in a home or restaurant. Everyday desi food: salan, dal, roti. Clean and careful in the kitchen."
+  },
+  "job-chefs": {
+    "name": "Job: Chef for a Private Home at RX Direct",
+    "description": "Good families and businesses are hiring through RX Direct. Restaurant, hotel or embassy experience. Pakistani plus continental or Chinese. Menu planning and hygiene."
+  },
+  "job-drivers": {
+    "name": "Job: Family Driver at RX Direct",
+    "description": "Good families and businesses are hiring through RX Direct. Valid driving licence (LTV). 2+ years of city driving. Knows the main city routes."
+  },
+  "job-maids": {
+    "name": "Job: House Maid at RX Direct",
+    "description": "Good families and businesses are hiring through RX Direct. Home cleaning and laundry experience. Cleans bathrooms, floors and kitchens well. Can wash and iron all fabrics."
+  },
+  "job-helpers": {
+    "name": "Job: Domestic Helper at RX Direct",
+    "description": "Good families and businesses are hiring through RX Direct. Fit and ready for physical work. Honest with money and shopping. Kitchen help experience is a plus."
+  },
+  "job-cleaners": {
+    "name": "Job: House and Office Cleaner at RX Direct",
+    "description": "Good families and businesses are hiring through RX Direct. Home or office cleaning experience. Uses cleaning products safely. Careful with furniture and belongings."
+  },
+  "job-security-guards": {
+    "name": "Job: Security Guard at RX Direct",
+    "description": "Good families and businesses are hiring through RX Direct. Ex-army or security company preferred. Alert, especially on night shifts. Can keep a visitor register."
+  },
+  "job-office-boys": {
+    "name": "Job: Office Boy at RX Direct",
+    "description": "Good families and businesses are hiring through RX Direct. Can read and write Urdu. Neat, polite and on time. Honest with cash and errands."
+  },
+  "job-babysitters-nannies": {
+    "name": "Job: Nanny / Babysitter at RX Direct",
+    "description": "Good families and businesses are hiring through RX Direct. Experience with babies or young children. Safe feeding, sleep and hygiene. Patient and gentle with children."
+  },
+  "job-gardeners": {
+    "name": "Job: Gardener (Mali) at RX Direct",
+    "description": "Good families and businesses are hiring through RX Direct. Lawn and plant care experience. Watering, cutting and seasonal planting. Can use garden tools and a mower."
+  },
+  "job-nurses": {
+    "name": "Job: Home Nurse at RX Direct",
+    "description": "Good families and businesses are hiring through RX Direct. Nursing diploma, degree or LHV. Nursing council registration. Hospital or home care experience."
+  },
+  "job-caretakers": {
+    "name": "Job: Elderly Caretaker at RX Direct",
+    "description": "Good families and businesses are hiring through RX Direct. Experience caring for elderly people. Patient, gentle and respectful. Helps with walking and bathing safely."
+  },
+  "job-couples": {
+    "name": "Job: Domestic Couple at RX Direct",
+    "description": "Good families and businesses are hiring through RX Direct. Married couple, both with valid CNICs. Household work experience. One partner can cook or drive."
+  },
+  "job-batman": {
+    "name": "Job: Personal Attendant (Batman) at RX Direct",
+    "description": "Good families and businesses are hiring through RX Direct. Batman or attendant experience. Disciplined, neat and discreet. Irons uniforms, polishes shoes."
+  },
+  "job-electricians": {
+    "name": "Job: Electrician at RX Direct",
+    "description": "Good families and businesses are hiring through RX Direct. Trade training or proven experience. Works safely with mains power. Has basic tools."
+  },
+  "job-plumbers": {
+    "name": "Job: Plumber at RX Direct",
+    "description": "Good families and businesses are hiring through RX Direct. Proven plumbing experience. Finds leaks before breaking walls. Knows gas geyser safety."
+  },
+  "job-carpenters": {
+    "name": "Job: Carpenter at RX Direct",
+    "description": "Good families and businesses are hiring through RX Direct. Proven carpentry experience. Accurate measuring and fitting. Has basic and power tools."
+  },
+  "job-painters": {
+    "name": "Job: Painter at RX Direct",
+    "description": "Good families and businesses are hiring through RX Direct. Proven painting experience. Good surface prep, neat finish. Protects floors and furniture."
+  }
+}
