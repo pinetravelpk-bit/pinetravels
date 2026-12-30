@@ -18,6 +18,7 @@ import SectionHeading from "@/components/SectionHeading";
 import ServiceCard from "@/components/ServiceCard";
 import CityCard from "@/components/CityCard";
 import BlogCard from "@/components/BlogCard";
+import ExplainerVideo from "@/components/ExplainerVideo";
 
 // The six categories the redesign features on the home page. The rest are a
 // click away via "View all services" and the Services menu.
@@ -102,6 +103,8 @@ export default function HomeClient({ posts, article }: { posts: BlogPostMeta[]; 
   return (
     <>
       <Hero />
+
+      <ExplainerVideo id="page-home" />
 
       <section className="bg-white pb-16 pt-10 sm:pb-20">
         <div className="container-px mx-auto max-w-8xl">

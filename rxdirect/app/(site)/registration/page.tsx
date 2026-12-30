@@ -7,6 +7,7 @@ import { breadcrumbSchema } from "@/lib/schema";
 import PageArticle from "@/components/PageArticle";
 import PageFaqSchema from "@/components/PageFaqSchema";
 import { getPageContent, pageMetadata } from "@/lib/pageContent";
+import ExplainerVideo from "@/components/ExplainerVideo";
 
 export const metadata: Metadata = pageMetadata("/registration", {
   title: "SECP Registration & Authenticity | Certified & Verified Company",
@@ -176,6 +177,7 @@ export default function RegistrationPage() {
         </p>
       </div>
     </div>
+    <ExplainerVideo id="page-registration" />
     <PageArticle page={getPageContent("/registration")} />
     </>
   );

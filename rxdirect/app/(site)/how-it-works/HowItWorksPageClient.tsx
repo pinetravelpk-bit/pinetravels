@@ -5,6 +5,7 @@ import { MessageCircle, ListChecks, Users2, CheckCircle2, IdCard, UserCheck, Han
 import { useTranslation } from "@/i18n/LanguageContext";
 import SectionHeading from "@/components/SectionHeading";
 import CTABanner from "@/components/CTABanner";
+import ExplainerVideo from "@/components/ExplainerVideo";
 
 export default function HowItWorksPageClient({ article }: { article?: ReactNode } = {}) {
   const { t } = useTranslation();
@@ -31,6 +32,8 @@ export default function HowItWorksPageClient({ article }: { article?: ReactNode 
           subtitle={t("howItWorksPage.subtitle")}
         />
       </section>
+
+      <ExplainerVideo id="page-how-it-works" />
 
       <section className="pb-16">
         <div className="container-px mx-auto max-w-8xl">

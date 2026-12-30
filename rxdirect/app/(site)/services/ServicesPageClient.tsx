@@ -6,6 +6,7 @@ import { useTranslation } from "@/i18n/LanguageContext";
 import SectionHeading from "@/components/SectionHeading";
 import ServiceCard from "@/components/ServiceCard";
 import CTABanner from "@/components/CTABanner";
+import ExplainerVideo from "@/components/ExplainerVideo";
 
 export default function ServicesPageClient({ article }: { article?: ReactNode } = {}) {
   const { t } = useTranslation();
@@ -20,6 +21,7 @@ export default function ServicesPageClient({ article }: { article?: ReactNode } 
           ))}
         </div>
       </div>
+      <ExplainerVideo id="page-services" />
       {article}
 
       <CTABanner />

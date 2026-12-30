@@ -7,6 +7,7 @@ import { WhatsAppIcon } from "@/components/icons";
 import SectionHeading from "@/components/SectionHeading";
 import JobsBoard from "@/components/JobsBoard";
 import { PageIntro } from "@/components/FormKit";
+import ExplainerVideo from "@/components/ExplainerVideo";
 
 export default function JobsPageClient() {
   const { t } = useTranslation();
@@ -28,6 +29,7 @@ export default function JobsPageClient() {
     <>
       <PageIntro eyebrow={t("jobsBoard.eyebrow")} title={t("jobsBoard.title")} subtitle={t("jobsBoard.subtitle")} />
       <JobsBoard />
+      <ExplainerVideo id="page-jobs" />
       <section className="section-py container-px mx-auto max-w-3xl">
         <SectionHeading title={t("jobsPage.title")} subtitle={t("jobsPage.subtitle")} />
         <p className="mt-8 leading-relaxed text-gray-600">{t("jobsPage.intro")}</p>

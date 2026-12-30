@@ -6,6 +6,7 @@ import { useTranslation, pick } from "@/i18n/LanguageContext";
 import SectionHeading from "@/components/SectionHeading";
 import CTABanner from "@/components/CTABanner";
 import FAQAccordion from "@/components/FAQAccordion";
+import ExplainerVideo from "@/components/ExplainerVideo";
 
 const factors = {
   en: [
@@ -101,6 +102,8 @@ export default function PricingPageClient({ article }: { article?: ReactNode } =
           </div>
         </div>
       </section>
+
+      <ExplainerVideo id="page-pricing" />
       {article}
 
       <CTABanner

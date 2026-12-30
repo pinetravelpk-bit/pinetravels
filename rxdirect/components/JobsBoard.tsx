@@ -8,6 +8,7 @@ import { cities } from "@/data/cities";
 import { useTranslation, pick } from "@/i18n/LanguageContext";
 import { apiGet, apiPostForm, type Job } from "@/lib/api";
 import { ErrorNote, Field, FileField, Honeypot, inputClass } from "@/components/FormKit";
+import ExplainerVideo, { hasExplainerVideo } from "@/components/ExplainerVideo";
 
 export default function JobsBoard() {
   const { t, locale } = useTranslation();
@@ -127,6 +128,12 @@ export default function JobsBoard() {
                     )}
                     {open && (
                       <div className="mt-4 space-y-3 text-sm text-gray-700">
+                        {job.category && hasExplainerVideo(`job-${job.category}`) && (
+                          <div>
+                            <p className="mb-2 font-semibold text-navy">{t("video.jobTitle")}</p>
+                            <ExplainerVideo id={`job-${job.category}`} compact />
+                          </div>
+                        )}
                         {job.description && <p className="whitespace-pre-line leading-relaxed">{job.description}</p>}
                         {job.requirements.length > 0 && (
                           <div>

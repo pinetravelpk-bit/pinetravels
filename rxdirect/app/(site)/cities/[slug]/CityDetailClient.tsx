@@ -20,6 +20,7 @@ import {
   cityTrustParagraph,
   cityFaqs,
 } from "@/lib/contentTemplates";
+import ExplainerVideo from "@/components/ExplainerVideo";
 
 export default function CityDetailClient({ city, article }: { city: City; article?: ReactNode }) {
   const { t, locale } = useTranslation();
@@ -74,6 +75,8 @@ export default function CityDetailClient({ city, article }: { city: City; articl
           </div>
         </div>
       </section>
+
+      <ExplainerVideo id={`city-${city.slug}`} />
 
       <section className="section-py container-px mx-auto max-w-8xl space-y-5">
         <p className="leading-relaxed text-gray-600">{pick(audience, locale)}</p>

@@ -8,6 +8,7 @@ import { cities } from "@/data/cities";
 import { useTranslation, pick } from "@/i18n/LanguageContext";
 import { apiPostForm } from "@/lib/api";
 import { ErrorNote, Field, FileField, FormCard, Honeypot, PageIntro, inputClass } from "@/components/FormKit";
+import ExplainerVideo from "@/components/ExplainerVideo";
 
 export default function StaffRegisterClient() {
   const { t, locale } = useTranslation();
@@ -46,6 +47,7 @@ export default function StaffRegisterClient() {
           ))}
         </ol>
       </PageIntro>
+      <ExplainerVideo id="page-staff-register" />
 
       <section className="container-px mx-auto max-w-4xl py-12">
         {doneRef ? (

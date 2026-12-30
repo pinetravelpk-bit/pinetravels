@@ -9,6 +9,7 @@ import { useTranslation, pick } from "@/i18n/LanguageContext";
 import { WhatsAppIcon } from "@/components/icons";
 import { trackLeadConversion } from "@/lib/analytics";
 import SectionHeading from "@/components/SectionHeading";
+import ExplainerVideo from "@/components/ExplainerVideo";
 
 type Status = "idle" | "submitting" | "success" | "error";
 
@@ -42,6 +43,7 @@ export default function ContactPageClient() {
   }
 
   return (
+    <>
     <section className="section-py container-px mx-auto max-w-8xl">
       <SectionHeading title={t("contactPage.title")} subtitle={t("contactPage.subtitle")} />
 
@@ -208,5 +210,7 @@ export default function ContactPageClient() {
         </div>
       </div>
     </section>
+    <ExplainerVideo id="page-contact" />
+    </>
   );
 }

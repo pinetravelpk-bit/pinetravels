@@ -7,6 +7,7 @@ import { business, telLink } from "@/data/business";
 import { services } from "@/data/services";
 import { cities } from "@/data/cities";
 import { useTranslation, pick } from "@/i18n/LanguageContext";
+import ExplainerVideo from "@/components/ExplainerVideo";
 
 // /hire-staff: the page behind every "Hire Staff" button. Service and city can be
 // pre-filled with ?service=cooks&city=lahore (slugs).
@@ -100,6 +101,8 @@ export default function HireStaffClient() {
           </aside>
         </div>
       </section>
+
+      <ExplainerVideo id="page-hire-staff" />
     </>
   );
 }

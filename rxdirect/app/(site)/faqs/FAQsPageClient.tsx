@@ -6,6 +6,7 @@ import { useTranslation } from "@/i18n/LanguageContext";
 import SectionHeading from "@/components/SectionHeading";
 import FAQAccordion from "@/components/FAQAccordion";
 import CTABanner from "@/components/CTABanner";
+import ExplainerVideo from "@/components/ExplainerVideo";
 
 export default function FAQsPageClient({ article }: { article?: ReactNode } = {}) {
   const { t } = useTranslation();
@@ -18,6 +19,7 @@ export default function FAQsPageClient({ article }: { article?: ReactNode } = {}
           <FAQAccordion items={faqs} />
         </div>
       </section>
+      <ExplainerVideo id="page-faqs" />
       {article}
 
       <CTABanner />

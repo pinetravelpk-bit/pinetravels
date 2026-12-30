@@ -495,5 +495,9 @@
     "nurseText": "Mareezon aur buzurg walidain ke liye qualified nurses",
     "officeBoyTitle": "Bharosemand office boys",
     "officeBoyText": "Chai, kaam kaaj, bank aur roz saaf suthra office"
+  },
+  "video": {
+    "title": "20 second ki video dekhein",
+    "jobTitle": "Is job ki video dekhein"
   }
 }

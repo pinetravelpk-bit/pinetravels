@@ -20,6 +20,7 @@ import {
   serviceOverviewTrustParagraph,
   serviceOverviewFaqs,
 } from "@/lib/contentTemplates";
+import ExplainerVideo from "@/components/ExplainerVideo";
 
 export default function ServiceDetailClient({ service, article }: { service: ServiceCategory; article?: ReactNode }) {
   const { t, locale } = useTranslation();
@@ -75,6 +76,8 @@ export default function ServiceDetailClient({ service, article }: { service: Ser
           />
         </div>
       </section>
+
+      <ExplainerVideo id={`service-${service.slug}`} />
 
       <section className="section-py bg-gray-50">
         <div className="container-px mx-auto grid max-w-8xl grid-cols-1 gap-10 lg:grid-cols-2">

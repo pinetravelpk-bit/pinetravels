@@ -8,6 +8,7 @@ import { business } from "@/data/business";
 import { useTranslation } from "@/i18n/LanguageContext";
 import SectionHeading from "@/components/SectionHeading";
 import CTABanner from "@/components/CTABanner";
+import ExplainerVideo from "@/components/ExplainerVideo";
 
 export default function AboutPageClient({ article }: { article?: ReactNode } = {}) {
   const { t } = useTranslation();
@@ -43,6 +44,8 @@ export default function AboutPageClient({ article }: { article?: ReactNode } = {
           </p>
         </div>
       </section>
+
+      <ExplainerVideo id="page-about" />
 
       <section className="section-py bg-brand-700">
         <div className="container-px mx-auto max-w-3xl text-center">
