@@ -8,7 +8,7 @@ import JsonLd from "@/components/JsonLd";
 import { canonicalUrl } from "@/data/business";
 import { useTranslation } from "@/i18n/LanguageContext";
 
-type VideoInfo = { name: string; description: string };
+type VideoInfo = { name: string; description: string; duration?: number };
 const VIDEOS = videos as Record<string, VideoInfo>;
 const UPLOAD_DATE = "2026-12-30";
 
@@ -52,7 +52,7 @@ export default function ExplainerVideo({ id, compact = false }: { id: string; co
           thumbnailUrl: canonicalUrl(poster),
           contentUrl: canonicalUrl(src),
           uploadDate: UPLOAD_DATE,
-          duration: "PT20S",
+          duration: `PT${Math.round(info.duration ?? 20)}S`,
         }}
       />
       <h2 className="mb-5 text-center text-xl font-extrabold text-navy sm:text-2xl">{t("video.title")}</h2>
